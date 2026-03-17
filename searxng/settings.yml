@@ -1,5 +1,9 @@
 # see https://docs.searxng.org/admin/settings/settings.html#settings-use-default-settings
 use_default_settings: true
+search:
+  formats:
+    - html
+    - json
 server:
   # base_url is defined in the SEARXNG_BASE_URL environment variable, see .env and docker-compose.yml
   secret_key: "82b2712459107b92d113bd7d81b5b085fa00ba46527a8756bd5c70da88e819bb"  # change this!

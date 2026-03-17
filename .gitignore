@@ -4,3 +4,9 @@ searxng-docker.service
 caddy
 srv
 searxng/uwsgi.ini
+
+# Local Python tooling artifacts
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
